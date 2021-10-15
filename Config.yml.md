@@ -24,7 +24,7 @@ pets:
     allow:
       riders: true
   scarecrow:
-    enable: false
+    enable: true
     tagVisible: true
     defaultName: Scarecrow Test
     interactMenu: true
